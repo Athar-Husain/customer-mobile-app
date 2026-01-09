@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "817830183144",
+    "project_id": "mwfibernet-f979e",
+    "storage_bucket": "mwfibernet-f979e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:817830183144:android:a0c8a08a614da16d3f895d",
+        "android_client_info": {
+          "package_name": "com.mwfibernet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAb7RvY5DFYpIGWVdwCvw6kjA7UcOxJ_xk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
